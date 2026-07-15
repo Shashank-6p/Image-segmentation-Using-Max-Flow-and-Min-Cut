@@ -1,0 +1,13 @@
+# Build output
+segment
+*.o
+*.out
+
+# Generated results (regenerate via `make run`)
+output_mask.png
+mask.png
+mask_test.png
+foreground_cutout.png
+
+# OS
+.DS_Store
